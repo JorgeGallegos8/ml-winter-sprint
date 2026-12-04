@@ -1,2 +1,5 @@
 # ml-winter-sprint
-Code, notes, and experiments from teaching myself ML and AI over winter break.
+
+## Progress log
+- **Day 1 (Dec 2):** 3B1B ch. 1–5.
+- **Day 2 (Dec 3):** 3B1B ch. 6–11.
