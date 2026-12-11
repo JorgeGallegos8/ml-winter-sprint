@@ -1,5 +1,7 @@
 # ml-winter-sprint
 
+A self-directed study of machine learning over winter break, focused on understanding how things work from the math up: linear algebra → probability → classic ML → deep learning, with notes and code.
+
 ## Progress log
 - **Day 1 (Dec 2):** 3B1B ch. 1-5.
 - **Day 2 (Dec 3):** 3B1B ch. 6-11.
