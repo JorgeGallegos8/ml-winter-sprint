@@ -12,3 +12,6 @@ A self-directed study of machine learning over winter break, focused on understa
 - **Day 7 (Dec 8):** 18.06 lecture 22 (diagonalization, powers of A).
 - **Day 8 (Dec 9):** 18.06 lecture 25 (symmetric matrices), 18.06SC practice problems.
 - **Day 9 (Dec 10):** self-test on linear algebra; 18.06 lecture 29 (SVD).
+- **Day 10 (Dec 11):** SVD by hand (warm-up); SVD image compression exercise.
+- **Day 11 (Dec 12):** StatQuest: probability vs. likelihood, normal distribution, expected values, conditional probability, Bayes' theorem, mean/variance/std, maximum likelihood.
+- **Day 12 (Dec 13):** Khan Academy practice; Kaggle Learn Pandas, lessons 1–3.
