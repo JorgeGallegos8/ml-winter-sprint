@@ -16,3 +16,8 @@ A self-directed study of machine learning over winter break, focused on understa
 - **Day 11 (Dec 12):** StatQuest: probability vs. likelihood, normal distribution, expected values, conditional probability, Bayes' theorem, mean/variance/std, maximum likelihood.
 - **Day 12 (Dec 13):** Khan Academy practice; Kaggle Learn Pandas, lessons 1–3.
 - **Day 13 (Dec 14):** Kaggle Learn Pandas, lessons 4–6; coin-flip MLE derivation by hand + code check; pandas: penguins data cleaning, 3 charts, correlation.
+- **Day 14 (Dec 15):** Break.
+- **Day 15 (Dec 16):** Break.
+- **Day 16 (Dec 17):** Read ISLP ch. 1 (introduction and notation).
+- **Day 17 (Dec 18):** ISLP ch. 2 notes: statistical learning, prediction vs inference, parametric vs non-parametric, bias–variance tradeoff, classification and KNN.
+- **Day 18 (Dec 19):** ISLP ch. 2 conceptual exercises 1–3 (flexibility, problem types, bias–variance sketch).
